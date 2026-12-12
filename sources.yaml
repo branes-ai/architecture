@@ -17,3 +17,4 @@ repos:
   - { name: auto-drone,            folders: [adr, plan] }
   - { name: embodied-ai-architect, folders: [adr, plan] }
   - { name: graphs,                folders: [adr, plan] }
+  - { name: embodied-ai-workloads, folders: [adr, plan] }   # the operator-level workload suite
